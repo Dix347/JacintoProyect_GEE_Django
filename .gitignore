@@ -1,0 +1,30 @@
+# Byte-compiled / cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+env/
+venv/
+.env/
+.venv/
+env.bak/
+venv.bak/
+entornoJ/
+
+# Django / Python artifacts
+db.sqlite3
+*.log
+
+# Coverage / testing
+.coverage
+.pytest_cache/
+htmlcov/
+
+# IDE / tooling
+.vscode/
+.idea/
+
+# Results / media caches
+results/
+sobras/
